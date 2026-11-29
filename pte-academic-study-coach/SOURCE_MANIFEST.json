@@ -1,0 +1,23 @@
+{
+  "packageVersion": "0.1.0-preview",
+  "sourceZip": "PTE_Academic_Study_Coach_Architecture_v0.1.0.zip",
+  "sourceZipContents": 140,
+  "importScope": "partial-core-preview",
+  "fullZipIncluded": false,
+  "sourceRepository": "giullianoFattori/pte-stury",
+  "sourceBranch": "master",
+  "sourceCommit": "99370bc8ae2f82434d0f53c971805469bd90e32a",
+  "snapshot": {
+    "taskTypes": 22,
+    "ready": 18,
+    "pending": 4,
+    "generatedItems": 87
+  },
+  "excluded": [
+    "audio",
+    "tts",
+    "personal-progress",
+    "original-react-source"
+  ],
+  "note": "Only the core files were migrated for review. Individual task cards and historical activity docs remain in the downloadable ZIP."
+}
