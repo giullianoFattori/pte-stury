@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "learnerId": "example-learner",
+  "goal": {
+    "pteTarget": null,
+    "targetSkills": [],
+    "examDate": null
+  },
+  "attempts": [],
+  "weaknesses": [],
+  "reviews": [],
+  "mastery": {},
+  "lastUpdated": null,
+  "note": "Exemplo fictício, sem dados reais de estudantes."
+}
